@@ -1,0 +1,2 @@
+# Analysis-of-Video-Action-Recognition-and-Image-Feature-Extraction-in-Sports
+The Visual Geometry Group (VGG) network and Inception model work together to leverage the advantages of the Virtual Network Gateway (VNG) network in capturing fine-grained spatial features and the multi-scale convolution ability of the Inception model, thereby generating more informative hierarchical feature representations.
